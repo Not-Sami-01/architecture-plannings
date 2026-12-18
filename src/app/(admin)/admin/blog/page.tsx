@@ -11,7 +11,7 @@ export default function AdminBlogPage() {
     <main className="flex flex-col gap-6">
       <div className="flex items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-semibold tracking-tight">Blog</h1>
+          <h1 className="font-display font-medium text-3xl tracking-tight">Blog</h1>
           <p className="mt-1 text-sm text-muted-foreground">
             Drafts and published posts shown on /blog, with tags and SEO metadata.
           </p>

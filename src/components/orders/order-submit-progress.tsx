@@ -75,7 +75,7 @@ export function OrderSubmitProgress({
             <LoaderCircleIcon className="mt-0.5 size-5 shrink-0 animate-spin text-primary" aria-hidden />
           )}
           <div>
-            <h2 id="submit-progress-heading" className="font-semibold tracking-tight">
+            <h2 id="submit-progress-heading" className="font-medium tracking-tight">
               {copy.heading}
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">{copy.sub}</p>

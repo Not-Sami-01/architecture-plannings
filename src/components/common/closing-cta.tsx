@@ -28,7 +28,7 @@ export function ClosingCta({
         <p className="max-w-xl leading-relaxed text-cta-band-foreground/75">{text}</p>
         <Button
           size="lg"
-          className="mt-1 bg-cta text-cta-foreground shadow-[0_3px_0_0_var(--cta-shadow)] transition-all hover:bg-cta/90 active:translate-y-[3px] active:shadow-none"
+          className="mt-1 bg-cta text-cta-foreground shadow-[0_3px_0_0_var(--cta-shadow)] transition-colors hover:bg-cta/90 active:translate-y-[3px] active:shadow-none"
           render={<Link href={ROUTES.newOrder} />}
         >
           {CTA.primary}

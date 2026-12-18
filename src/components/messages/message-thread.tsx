@@ -113,7 +113,7 @@ export function MessageThread({
     <section aria-label="Messages" className="rounded-xl border">
       {hideHeader ? null : (
         <header className="border-b px-4 py-3">
-          <h2 className="text-sm font-semibold">Messages</h2>
+          <h2 className="text-sm font-medium">Messages</h2>
           <p className="text-xs text-muted-foreground">
             Ask questions or share feedback about this order.
           </p>

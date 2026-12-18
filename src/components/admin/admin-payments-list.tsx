@@ -76,12 +76,11 @@ export function AdminPaymentsList({ orderId, currency }: AdminPaymentsListProps)
                         ? "destructive"
                         : "secondary"
                   }
-                  className="text-[10px]"
                 >
                   {PAYMENT_STATUS_LABELS[payment.status]}
                 </Badge>
               </div>
-              <span className="text-base font-semibold tabular-nums">
+              <span className="text-base font-medium tabular-nums">
                 {formatMoney(payment.amount, currency)}
               </span>
             </div>

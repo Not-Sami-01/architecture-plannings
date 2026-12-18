@@ -58,7 +58,7 @@ export function NeedsAttentionCard({ fallback }: NeedsAttentionCardProps) {
             className="flex items-center justify-between gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50"
           >
             <span className="text-sm">{item.label}</span>
-            <span className="text-base font-semibold tabular-nums">{item.count}</span>
+            <span className="text-base font-medium tabular-nums">{item.count}</span>
           </Link>
         ))}
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
@@ -67,7 +67,7 @@ export function NeedsAttentionCard({ fallback }: NeedsAttentionCardProps) {
             className="flex items-center justify-between gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50"
           >
             <span className="text-sm">Payments awaiting verification</span>
-            <span className="text-base font-semibold tabular-nums">
+            <span className="text-base font-medium tabular-nums">
               {stats.needsAttention.pendingPayments}
             </span>
           </Link>
@@ -76,7 +76,7 @@ export function NeedsAttentionCard({ fallback }: NeedsAttentionCardProps) {
             className="flex items-center justify-between gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50"
           >
             <span className="text-sm">Revision requests to accept</span>
-            <span className="text-base font-semibold tabular-nums">
+            <span className="text-base font-medium tabular-nums">
               {stats.needsAttention.openRevisions}
             </span>
           </Link>

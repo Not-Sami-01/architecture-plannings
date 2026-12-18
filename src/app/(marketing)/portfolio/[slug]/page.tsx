@@ -110,19 +110,19 @@ export default async function PortfolioProjectPage({ params }: ProjectPageProps)
 
         <dl className="mt-8 grid gap-4 rounded-xl border p-5 text-sm sm:grid-cols-4">
           <div>
-            <dt className="text-xs uppercase tracking-wide text-muted-foreground">Plot size</dt>
+            <dt className="text-xs text-muted-foreground">Plot size</dt>
             <dd className="mt-1 font-medium">{project.plotSize}</dd>
           </div>
           <div>
-            <dt className="text-xs uppercase tracking-wide text-muted-foreground">Category</dt>
+            <dt className="text-xs text-muted-foreground">Category</dt>
             <dd className="mt-1 font-medium">{project.category}</dd>
           </div>
           <div>
-            <dt className="text-xs uppercase tracking-wide text-muted-foreground">Style</dt>
+            <dt className="text-xs text-muted-foreground">Style</dt>
             <dd className="mt-1 font-medium">{styleLabel}</dd>
           </div>
           <div>
-            <dt className="text-xs uppercase tracking-wide text-muted-foreground">Reference</dt>
+            <dt className="text-xs text-muted-foreground">Reference</dt>
             <dd className="mt-1 font-medium">/portfolio/{project.slug}</dd>
           </div>
         </dl>
@@ -134,7 +134,7 @@ export default async function PortfolioProjectPage({ params }: ProjectPageProps)
         ) : null}
 
         <div className="mt-8 rounded-xl border border-dashed bg-muted/30 p-6">
-          <h2 className="text-lg font-semibold tracking-tight">Like this design?</h2>
+          <h2 className="font-display font-medium text-lg tracking-tight">Like this design?</h2>
           <p className="mt-1 max-w-2xl text-sm text-muted-foreground">
             We adapt the idea to your plot rather than copying it exactly. Upload this project as a
             reference in your order and the first draft will move closer to what you imagine.

@@ -53,10 +53,11 @@ Schemes are declared in `THEME_SCHEMES` (`src/config/constants.ts`) with swatch 
 
 **Space Grotesk + Inter** — crisp architectural headlines with precise everything else. (Client decision: replaces the identity sheet's DM Serif Display, which read poorly in practice; Space Grotesk feels more modern and architectural.)
 
-- **Display:** **Space Grotesk** (variable 300–700, self-hosted via `next/font/google` → `--font-display`, utility `font-display`) for **every** marketing `h1`/`h2`, card titles, the wordmark and closing-band headings. Display headings sit at **weight 500** (`font-display font-medium`). Space Grotesk has **no italics** — hierarchy comes from scale and color, never synthesized oblique.
+- **Display:** **Space Grotesk** (variable 300–700, self-hosted via `next/font/google` → `--font-display`, utility `font-display`) for **every** page and section `h1`/`h2` (marketing *and* app/admin), card titles, the wordmark and closing-band headings. Display headings sit at **weight 500** (`font-display font-medium`). Space Grotesk has **no italics** — hierarchy comes from scale and color, never synthesized oblique.
 - **Body / UI:** **Inter** (variable, self-hosted → `--font-sans`) for body, nav, tables, forms and dashboards.
+- **Weights:** 400 for body, **500** for headings, figures and emphasis (`font-medium`; money and counts add `tabular-nums`). `font-semibold` is reserved for the 11px eyebrow below — no 700+ anywhere.
 - **Mono:** Geist Mono for identifiers (order numbers) and `01`/`02` step numerals only.
-- **Labels / eyebrows:** Inter Semibold 11/16, uppercase, tracked — `text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-foreground` (`text-hero-accent` on Graphite bands).
+- **Labels / eyebrows:** Inter Semibold 11/16, uppercase, tracked — `text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-foreground` (`text-hero-accent` on Graphite bands). Uppercase is **only** for eyebrows; every other label (badges, `dt` rows, filter groups, shell tags) is sentence case at `text-xs`.
 - Scale: hero `text-4xl → lg:text-7xl leading-[1.05]`; page titles `text-4xl md:text-5xl`; section titles `text-3xl md:text-4xl`; card titles `font-display font-medium text-xl/2xl`; body `text-base`/`text-sm`.
 
 ## Spacing & radius
@@ -88,7 +89,7 @@ The supplied brick **A** keeps its light field and original proportions — no r
 
 - **Icons:** `lucide-react` only.
 - **Buttons:** shadcn/Base-UI `Button`. For links use `render={<Link href={…} />}` — the shared `Button` sets `nativeButton={false}` automatically for non-button renders. Default buttons are Patina (`bg-primary`); `bg-cta` (pressed shadow) is reserved for the hero and closing-band CTAs.
-- **Selected card state:** `border-primary ring-1 ring-primary/40` + a `Badge` (see `order-form-step-package.tsx`).
+- **Selected card state:** `border-primary bg-primary/5` + a `BadgeCheckIcon` (see `order-form-step-package.tsx`); a featured `PackageCard` gets `border-primary` alone — no rings, glows or hover shadows, a surface step and a hairline carry state.
 - **Status badge:** `order-status-badge.tsx` maps statuses to badge variants — do not improvise colors per status.
 - **Images:** real renders live in `public/images/`; any section that needs a photo we do not have yet uses `PLACEHOLDER_IMAGE` (`https://placehold.net/400x400.png`, allowed in `next.config.ts` `images.remotePatterns`). Decorative photos get `alt=""` + `aria-hidden`; meaningful ones get copy from `src/content/*`.
 - Every list: loading skeleton + empty state; every form: inline validation + pending state. Mobile first — verify at 375px. Touch targets ≥ 44px (`min-h-11` on inline links/chips).

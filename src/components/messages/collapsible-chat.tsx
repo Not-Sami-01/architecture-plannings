@@ -70,9 +70,9 @@ export function CollapsibleChat({ orderId, allowInternal = false }: CollapsibleC
     <div className="flex flex-col rounded-xl border [&>section]:border-0">
       <div className="flex items-center justify-between gap-2 border-b px-4 py-3">
         <div className="flex items-center gap-2">
-          <h2 className="text-sm font-semibold">Messages</h2>
+          <h2 className="text-sm font-medium">Messages</h2>
           {!open && unread.data > 0 ? (
-            <Badge className="px-1.5 text-[10px]" aria-label={`${unread.data} unread messages`}>
+            <Badge className="px-1.5" aria-label={`${unread.data} unread messages`}>
               {unread.data}
             </Badge>
           ) : null}

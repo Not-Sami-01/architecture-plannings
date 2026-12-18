@@ -53,7 +53,7 @@ export function HomeHero() {
           <div className="mt-8 flex flex-col items-start gap-3">
             <Button
               size="lg"
-              className="rounded-full bg-cta px-7 text-cta-foreground shadow-[0_3px_0_0_var(--cta-shadow)] transition-all hover:bg-cta/90 active:translate-y-[3px] active:shadow-none"
+              className="rounded-full bg-cta px-7 text-cta-foreground shadow-[0_3px_0_0_var(--cta-shadow)] transition-colors hover:bg-cta/90 active:translate-y-[3px] active:shadow-none"
               render={<Link href={ROUTES.newOrder} />}
             >
               {CTA.primary}

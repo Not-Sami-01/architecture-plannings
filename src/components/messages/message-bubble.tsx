@@ -84,9 +84,7 @@ export function MessageBubble({
           </TooltipContent>
         </Tooltip>
         {message.internal ? (
-          <Badge variant="secondary" className="text-[10px] uppercase">
-            Internal
-          </Badge>
+          <Badge variant="secondary">Internal</Badge>
         ) : null}
       </div>
 

@@ -92,7 +92,7 @@ export function AdminRevisionsCard({
                     <span className="text-sm font-medium">Revision #{revision.number}</span>
                     <div className="flex items-center gap-2">
                       {revision.extraFeeRequired ? (
-                        <Badge variant="secondary" className="text-[10px]">
+                        <Badge variant="secondary">
                           Extra fee {isBlocked ? "unpaid" : "paid"}
                         </Badge>
                       ) : null}
@@ -100,7 +100,6 @@ export function AdminRevisionsCard({
                         variant={
                           revision.status === REVISION_STATUSES.DONE ? "default" : "secondary"
                         }
-                        className="text-[10px]"
                       >
                         {revision.status === REVISION_STATUSES.DONE ? "Handled" : "Open"}
                       </Badge>

@@ -81,7 +81,7 @@ export function OrderDetailView({ orderId }: OrderDetailViewProps) {
     <div className="flex flex-col gap-6">
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-semibold tracking-tight">{order.number}</h1>
+          <h1 className="font-display font-medium text-3xl tracking-tight">{order.number}</h1>
           <p className="mt-1 text-sm text-muted-foreground">
             Submitted {new Date(order.createdAt).toLocaleDateString()}
           </p>

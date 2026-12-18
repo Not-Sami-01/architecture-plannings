@@ -79,7 +79,7 @@ export function AdminShell({ email, children }: AdminShellProps) {
       <aside className="liquid-glass liquid-glass-rail sticky top-0 hidden h-svh w-60 shrink-0 flex-col md:flex">
         <div className="flex h-16 items-center gap-2 border-b border-white/15 px-4">
           <Logo href={ROUTES.admin.root} />
-          <span className="rounded-full border border-white/25 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+          <span className="rounded-full border border-white/25 px-2 py-0.5 text-xs font-medium text-muted-foreground">
             Admin
           </span>
         </div>
@@ -113,7 +113,7 @@ export function AdminShell({ email, children }: AdminShellProps) {
         <header className="sticky top-0 z-40 flex min-h-16 items-center justify-between gap-3 border-b bg-background/80 px-4 backdrop-blur md:hidden">
           <div className="flex min-w-0 items-center gap-2">
             <Logo href={ROUTES.admin.root} />
-            <span className="rounded-full border px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+            <span className="rounded-full border px-2 py-0.5 text-xs font-medium text-muted-foreground">
               Admin
             </span>
           </div>

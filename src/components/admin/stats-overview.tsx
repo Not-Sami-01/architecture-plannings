@@ -1,15 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import {
-  BanknoteIcon,
-  DraftingCompassIcon,
-  FileClockIcon,
-  InboxIcon,
-  PencilRulerIcon,
-  ReceiptTextIcon,
-  WalletIcon,
-} from "lucide-react";
+import { ChevronRightIcon } from "lucide-react";
 
 import { APP, ROUTES } from "@/config/constants";
 import { formatMoney } from "@/lib/format";
@@ -42,25 +34,12 @@ function formatRevenue(revenue: Revenue, field: RevenueField, siteCurrency: stri
     .join(" · ");
 }
 
-function KpiCard({
-  label,
-  value,
-  icon: Icon,
-}: {
-  label: string;
-  value: string;
-  icon: React.ComponentType<{ className?: string }>;
-}) {
+function KpiCard({ label, value }: { label: string; value: string }) {
   return (
     <Card>
-      <CardContent className="flex items-center justify-between gap-2">
-        <div className="flex flex-col gap-1">
-          <span className="text-xs text-muted-foreground">{label}</span>
-          <span className="text-xl font-semibold tabular-nums">{value}</span>
-        </div>
-        <span className="rounded-lg border bg-muted p-2 text-muted-foreground">
-          <Icon className="size-4" aria-hidden />
-        </span>
+      <CardContent className="flex flex-col gap-1">
+        <span className="text-xs text-muted-foreground">{label}</span>
+        <span className="text-2xl font-medium tabular-nums">{value}</span>
       </CardContent>
     </Card>
   );
@@ -99,11 +78,11 @@ export function StatsOverview() {
   }
 
   const funnel = [
-    { status: "SUBMITTED", count: stats.needsAttention.submitted, icon: InboxIcon, label: "Submitted" },
-    { status: "AWAITING_ADVANCE", count: stats.needsAttention.awaitingAdvance, icon: WalletIcon, label: "Awaiting advance" },
-    { status: "IN_DESIGN", count: stats.needsAttention.inDesign, icon: PencilRulerIcon, label: "In design" },
-    { status: "DRAFT_DELIVERED", count: stats.needsAttention.draftDelivered, icon: DraftingCompassIcon, label: "Draft delivered" },
-    { status: "AWAITING_FINAL_PAYMENT", count: stats.needsAttention.awaitingFinalPayment, icon: ReceiptTextIcon, label: "Awaiting final" },
+    { status: "SUBMITTED", count: stats.needsAttention.submitted, label: "Submitted" },
+    { status: "AWAITING_ADVANCE", count: stats.needsAttention.awaitingAdvance, label: "Awaiting advance" },
+    { status: "IN_DESIGN", count: stats.needsAttention.inDesign, label: "In design" },
+    { status: "DRAFT_DELIVERED", count: stats.needsAttention.draftDelivered, label: "Draft delivered" },
+    { status: "AWAITING_FINAL_PAYMENT", count: stats.needsAttention.awaitingFinalPayment, label: "Awaiting final" },
   ];
 
   return (
@@ -112,22 +91,18 @@ export function StatsOverview() {
         <KpiCard
           label="Total revenue (paid)"
           value={formatRevenue(stats.revenue, "totalPaid", currency)}
-          icon={BanknoteIcon}
         />
         <KpiCard
           label="Revenue this month"
           value={formatRevenue(stats.revenue, "thisMonthPaid", currency)}
-          icon={FileClockIcon}
         />
         <KpiCard
           label="Advance payments received"
           value={formatRevenue(stats.revenue, "advancePaid", currency)}
-          icon={WalletIcon}
         />
         <KpiCard
           label="Extra revision charges"
           value={formatRevenue(stats.revenue, "extraRevisionPaid", currency)}
-          icon={ReceiptTextIcon}
         />
       </div>
 
@@ -140,15 +115,13 @@ export function StatsOverview() {
             <Link
               key={step.status}
               href={`${ROUTES.admin.orders}?status=${step.status}`}
-              className="flex items-center gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50"
+              className="flex items-center justify-between gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50"
             >
-              <span className="rounded-lg border bg-muted p-2 text-muted-foreground">
-                <step.icon className="size-4" aria-hidden />
-              </span>
               <span className="flex flex-col">
-                <span className="text-lg font-semibold tabular-nums">{step.count}</span>
+                <span className="text-lg font-medium tabular-nums">{step.count}</span>
                 <span className="text-xs text-muted-foreground">{step.label}</span>
               </span>
+              <ChevronRightIcon className="size-4 shrink-0 text-muted-foreground" aria-hidden />
             </Link>
           ))}
         </CardContent>

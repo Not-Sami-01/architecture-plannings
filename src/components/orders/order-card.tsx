@@ -20,7 +20,7 @@ export function OrderCard({ order }: OrderCardProps) {
     >
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-semibold tracking-tight">{order.number}</span>
+          <span className="font-medium tracking-tight">{order.number}</span>
           <OrderStatusBadge status={order.status} />
         </div>
         <p className="mt-1 truncate text-sm text-muted-foreground">

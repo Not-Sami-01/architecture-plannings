@@ -21,7 +21,7 @@ export default async function AdminOrdersPage({
   return (
     <main className="flex flex-col gap-6">
       <div>
-        <h1 className="text-3xl font-semibold tracking-tight">Orders</h1>
+        <h1 className="font-display font-medium text-3xl tracking-tight">Orders</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           Every submitted order. Open one to send a quote, update its status, and message the
           client.

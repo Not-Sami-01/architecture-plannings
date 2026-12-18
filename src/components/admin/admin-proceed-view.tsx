@@ -77,7 +77,7 @@ export function AdminProceedView({ orderId }: AdminProceedViewProps) {
 
       <header className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0">
-          <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+          <h1 className="font-display font-medium text-2xl tracking-tight sm:text-3xl">
             Proceed {order.number}
           </h1>
           <p className="mt-1 break-words text-sm text-muted-foreground">

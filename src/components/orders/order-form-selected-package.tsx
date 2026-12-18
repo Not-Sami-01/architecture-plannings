@@ -29,7 +29,7 @@ export function OrderFormSelectedPackage({ form, packages, onChange }: OrderForm
     <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border border-primary/30 bg-primary/5 p-4">
       <LayersIcon className="size-5 text-primary" aria-hidden />
       <div className="min-w-0 flex-1">
-        <p className="flex items-center gap-1.5 text-sm font-semibold">
+        <p className="flex items-center gap-1.5 text-sm font-medium">
           {pkg.name}
           <CheckIcon className="size-4 text-primary" aria-hidden />
         </p>

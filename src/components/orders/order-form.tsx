@@ -169,7 +169,7 @@ export function OrderForm() {
     const returnTo = `${pathname}${qs ? `?${qs}` : ""}`;
     return (
       <div className="flex flex-col items-center gap-4 rounded-xl border p-10 text-center">
-        <p className="text-lg font-semibold">Sign in to start your order</p>
+        <p className="text-lg font-medium">Sign in to start your order</p>
         <p className="text-sm text-muted-foreground">
           Orders are tied to your account so you can track quotes, revisions, and files. Your
           answers here are saved — you will come straight back to this step.
@@ -186,8 +186,8 @@ export function OrderForm() {
     const sessionKnown = !sessionLoadings.loading;
     return (
       <div className="flex flex-col items-center gap-4 rounded-xl border p-10 text-center">
-        <p className="text-lg font-semibold">
-          Order {createdOrder.number} submitted!
+        <p className="text-lg font-medium">
+          Order {createdOrder.number} submitted
         </p>
         <p className="text-sm text-muted-foreground">
           {signedIn

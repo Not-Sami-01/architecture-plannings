@@ -73,7 +73,7 @@ export default async function PortfolioPage({ searchParams }: PortfolioIndexProp
       <section className="mx-auto w-full max-w-6xl px-4 pb-12" aria-label="Projects">
         <nav aria-label="Filter projects" className="mb-6 flex flex-col gap-3">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+            <span className="text-xs font-medium text-muted-foreground">
               Plot size
             </span>
             {pill(ROUTES.portfolio, "All", !hasFilters)}
@@ -86,7 +86,7 @@ export default async function PortfolioPage({ searchParams }: PortfolioIndexProp
             ))}
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+            <span className="text-xs font-medium text-muted-foreground">
               Style
             </span>
             {PORTFOLIO_STYLE_OPTIONS.map((option) => (
@@ -107,7 +107,7 @@ export default async function PortfolioPage({ searchParams }: PortfolioIndexProp
           </div>
         ) : (
           <div className="rounded-xl border border-dashed bg-muted/30 p-8">
-            <h2 className="text-xl font-semibold tracking-tight">
+            <h2 className="font-display font-medium text-xl tracking-tight">
               {hasFilters ? "No projects match these filters" : "Gallery in progress"}
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">

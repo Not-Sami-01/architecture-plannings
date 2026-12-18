@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CheckIcon, XIcon } from "lucide-react";
 
 import { CTA, ROUTES } from "@/config/constants";
 import { banners } from "@/content/banners";
@@ -31,9 +32,6 @@ const PACKAGE_LINKS: Record<string, string> = {
   "plan-elevation": ROUTES.packagePages.planElevation,
   "full-package": ROUTES.packagePages.fullPackage,
 };
-
-const CHECK = "✔";
-const CROSS = "✘";
 
 export default async function ServicesPage() {
   // null = fetch failed (distinct from a legitimately empty package list).
@@ -110,8 +108,15 @@ export default async function ServicesPage() {
                   </th>
                   {packages.map((pkg) => (
                     <td key={pkg.slug} className="px-4 py-3">
-                      <span aria-label={row.slugs.includes(pkg.slug) ? "Included" : "Not included"}>
-                        {row.slugs.includes(pkg.slug) ? CHECK : CROSS}
+                      <span
+                        role="img"
+                        aria-label={row.slugs.includes(pkg.slug) ? "Included" : "Not included"}
+                      >
+                        {row.slugs.includes(pkg.slug) ? (
+                          <CheckIcon className="size-4 text-primary" aria-hidden />
+                        ) : (
+                          <XIcon className="size-4 text-muted-foreground/60" aria-hidden />
+                        )}
                       </span>
                     </td>
                   ))}

@@ -23,11 +23,11 @@ function RevisionRow({ revision }: { revision: ClientOrderDetail["revisions"][nu
         <span className="text-sm font-medium">Revision #{revision.number}</span>
         <div className="flex items-center gap-2">
           {revision.extraFeeRequired ? (
-            <Badge variant={revision.extraFeePaid ? "secondary" : "destructive"} className="text-[10px]">
+            <Badge variant={revision.extraFeePaid ? "secondary" : "destructive"}>
               {revision.extraFeePaid ? "Extra fee paid" : "Extra fee due"}
             </Badge>
           ) : null}
-          <Badge variant={isDone ? "default" : "secondary"} className="text-[10px]">
+          <Badge variant={isDone ? "default" : "secondary"}>
             {isDone ? "Delivered" : "Requested"}
           </Badge>
         </div>

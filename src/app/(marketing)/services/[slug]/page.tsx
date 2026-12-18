@@ -63,7 +63,7 @@ export default async function PackagePage({ params }: PackagePageProps) {
         </h2>
         {pkg ? (
           <div className="mt-6 rounded-xl border bg-card p-6">
-            <p className="text-3xl font-semibold tracking-tight">
+            <p className="font-display font-medium text-3xl tracking-tight">
               {formatMoney(pkg.price, currency)}
             </p>
             <p className="mt-2 text-sm text-muted-foreground">

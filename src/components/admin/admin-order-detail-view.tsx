@@ -71,7 +71,7 @@ export function AdminOrderDetailView({ orderId }: AdminOrderDetailViewProps) {
       </Link>
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-semibold tracking-tight">{order.number}</h1>
+          <h1 className="font-display font-medium text-3xl tracking-tight">{order.number}</h1>
           <p className="mt-1 text-sm text-muted-foreground">
             {order.user.name ?? "No name"} · {order.user.email} · submitted{" "}
             {new Date(order.createdAt).toLocaleString()}

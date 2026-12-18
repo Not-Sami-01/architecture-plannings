@@ -87,10 +87,8 @@ export function OrderFormStepPackage({
               }
             }}
             className={
-              "relative cursor-pointer transition-all hover:border-primary hover:shadow-md " +
-              (isSelected
-                ? "border-primary bg-primary/5 shadow-sm ring-2 ring-primary/40"
-                : "")
+              "relative cursor-pointer transition-colors hover:border-primary " +
+              (isSelected ? "border-primary bg-primary/5" : "")
             }
           >
             {isSelected ? (
@@ -104,7 +102,7 @@ export function OrderFormStepPackage({
               <CardDescription>{pkg.description}</CardDescription>
             </CardHeader>
             <CardContent className="flex flex-col gap-3">
-              <p className="text-2xl font-semibold tracking-tight">
+              <p className="text-2xl font-medium tracking-tight">
                 {money(pkg.price)}
               </p>
               <ul className="flex flex-col gap-1.5 text-sm">

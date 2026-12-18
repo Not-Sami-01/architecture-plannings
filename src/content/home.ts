@@ -137,15 +137,15 @@ export const homeHero = {
 /** Full-bleed image banner between the process and packages sections. */
 export const homeBanner = {
   eyebrow: "One dashboard, start to finish",
-  heading: "Every drawing, every revision, tracked in one place.",
+  heading: "Every drawing, every revision, tracked in one place",
   text: "Follow your order from submission to final files — watermarked drafts, remaining revisions and payment status are always visible.",
   cta: { label: "See how it works", href: ROUTES.howItWorks },
 } as const;
 
 /** "Press once…" section. */
 export const homeProcess = {
-  eyebrow: "One button. Everything handled.",
-  heading: "Press once. We guide you through the rest.",
+  eyebrow: "One button. Everything handled",
+  heading: "Press once. We guide you through the rest",
   text: "The button opens a short form. After that, every step lives in your dashboard, and you get an email whenever something changes.",
   cards: [
     { title: "Share your plot", text: "Size, facing, rooms, style and photos." },
@@ -159,7 +159,7 @@ export const homeProcess = {
 
 export const homePackages = {
   eyebrow: "Packages",
-  heading: "Pick what you need. Upgrade anytime.",
+  heading: "Pick what you need. Upgrade anytime",
   text: "Every package includes free revisions. Extra revisions are quoted transparently, and prices are managed in the admin panel.",
   /** Seeded package slug shown as "Most popular". */
   featuredSlug: "plan-elevation",
@@ -192,6 +192,6 @@ export const homeTrust = {
 export const homeQuickAnswers: readonly FaqItem[] = [homeFaq[0], homeFaq[1], homeFaq[4]];
 
 export const homeCta = {
-  heading: "Your house starts with one click.",
+  heading: "Your house starts with one click",
   text: "Five minutes now. A plan you can build from later.",
 } as const;

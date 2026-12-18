@@ -318,11 +318,11 @@ export const PACKAGE_PAGES: Record<string, PackagePageContent> = {
       },
       { kind: "h2", id: "how-we-prepare", text: "How we prepare your drawing set" },
       { kind: "steps", items: [
-        { title: "Layout first.", text: "We finalize the floor plan with you, because everything else depends on it." },
-        { title: "Elevation next.", text: "The exterior is shaped around the approved plan." },
-        { title: "Sections and schedules.", text: "Once plan and elevation are agreed, we add the technical drawings." },
-        { title: "Consistency check.", text: "We cross-check dimensions and openings across all drawings." },
-        { title: "Review and revise.", text: "You see watermarked drafts and request your free revisions." },
+        { title: "Layout first", text: "We finalize the floor plan with you, because everything else depends on it." },
+        { title: "Elevation next", text: "The exterior is shaped around the approved plan." },
+        { title: "Sections and schedules", text: "Once plan and elevation are agreed, we add the technical drawings." },
+        { title: "Consistency check", text: "We cross-check dimensions and openings across all drawings." },
+        { title: "Review and revise", text: "You see watermarked drafts and request your free revisions." },
       ] },
       { kind: "h2", id: "who-should-choose", text: "Who should choose the Full Package?" },
       { kind: "ul", items: [

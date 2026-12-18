@@ -40,7 +40,7 @@ export function PackageCard({
     <article
       className={cn(
         "flex h-full flex-col overflow-hidden rounded-lg border bg-card",
-        featured && "border-primary ring-1 ring-primary/40"
+        featured && "border-primary"
       )}
     >
       <Image
@@ -53,14 +53,14 @@ export function PackageCard({
       <div className="flex flex-1 flex-col gap-4 p-5">
         <div>
           {featured && featuredLabel ? (
-            <Badge variant="secondary" className="mb-2 w-fit uppercase tracking-widest">
+            <Badge variant="secondary" className="mb-2 w-fit">
               {featuredLabel}
             </Badge>
           ) : null}
           <h3 className="font-display font-medium text-2xl leading-snug tracking-tight">{pkg.name}</h3>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{pkg.description}</p>
         </div>
-        <p className="text-2xl font-semibold tracking-tight">{formatMoney(pkg.price, currency)}</p>
+        <p className="text-2xl font-medium tracking-tight">{formatMoney(pkg.price, currency)}</p>
         <ul className="flex flex-col gap-2 text-sm">
           {pkg.deliverables.map((deliverable) => (
             <li key={deliverable} className="flex items-start gap-2">
